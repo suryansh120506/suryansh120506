@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hi there, I'm Suryansh Tripathi 👋
+**Machine Learning & Data Science Engineer | Building Intelligent Systems & Data Pipelines**
 
-<!--
-**suryansh120506/suryansh120506** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+* 🔭 I’m currently building machine learning pipelines, quantitative trading engines, and scalable data systems.
+* ⚡ Tech Stack: **Python, PyTorch, Scikit-Learn, FastAPI, Pandas, NumPy, SQL, Next.js**.
+* 💼 Recent Experience: Data Analyst Intern at **Genero Technology**.
+* 📫 Reach out: [suryansh.t1205@gmail.com](mailto:suryansh.t1205@gmail.com)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Core Tech Stack & AI/ML Tools
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![PostgreSQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+
+---
+### 📊 GitHub Stats
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=suryansh120506&show_icons=true&theme=tokyonight&hide_border=true" />
+</div>
