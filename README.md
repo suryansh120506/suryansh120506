@@ -18,6 +18,4 @@
 
 ---
 ### 📊 GitHub Stats
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=suryansh120506&show_icons=true&theme=tokyonight&hide_border=true" />
-</div>
+![Suryansh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=suryansh120506&show_icons=true&theme=tokyonight&hide_border=true)
