@@ -2,8 +2,8 @@
 **Machine Learning & Data Science Engineer | Building Intelligent Systems & Data Pipelines**
 
 * 🔭 I’m currently building machine learning pipelines, quantitative trading engines, and scalable data systems.
-* ⚡ Tech Stack: **Python, PyTorch, Scikit-Learn, FastAPI, Pandas, NumPy, SQL, Next.js**.
-* 💼 Recent Experience: Data Analyst Intern at **Genero Technology**.
+* ⚡ Tech Stack: **Python, PyTorch, Scikit-Learn, FastAPI, Pandas, NumPy, SQL, Next.js, C++, Typescript**.
+* 💼 Recent Experience: Software Developer Intern at **VK Global Digital**and Data Analyst Intern at **Genero Technology**.
 * 📫 Reach out: [suryansh.t1205@gmail.com](mailto:suryansh.t1205@gmail.com)
 
 ---
